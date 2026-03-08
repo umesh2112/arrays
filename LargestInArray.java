@@ -12,3 +12,4 @@ public class LargestInArray {
     }
     
 }
+ // added a new line here 
